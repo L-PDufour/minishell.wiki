@@ -17,4 +17,5 @@
 - [Recursive descent parser](https://en.wikipedia.org/wiki/Recursive_descent_parser)
 - [Theory of computation](https://en.wikipedia.org/wiki/Theory_of_computation)
 - [Precedence climbing](https://eli.thegreenplace.net/2012/08/02/parsing-expressions-by-precedence-climbing)
+- [GitBook function 42](https://42-cursus.gitbook.io/guide/rank-03/minishell-todo/functions#readline-1)
 - [youtube](https://www.youtube.com/watch?v=ubt-UjcQUYg)
