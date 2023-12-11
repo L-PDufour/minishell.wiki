@@ -1,4 +1,5 @@
 - [Article medium](https://m4nnb3ll.medium.com/minishell-building-a-mini-bash-a-42-project-b55a10598218)
+- [Wiki analyse lexical](https://en.wikipedia.org/wiki/Lexical_analysis)
 - [Here-Documents](https://www.gnu.org/software/bash/manual/bash.html#Here-Documents)
 - [Signal Actions](https://www.gnu.org/software/libc/manual/html_node/Initial-Signal-Actions.html)
 - [Env](https://www.shell-tips.com/bash/environment-variables/#gsc.tab=0)
